@@ -49,6 +49,7 @@
 - [chatbox](https://github.com/chatboxai/chatbox)
 
 #### 开源
+- [mastra](https://github.com/convex/mastra)
 - [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS)
 - [tutti](https://github.com/tutti-os/tutti)
 - [chat-demo](https://github.com/deepseek-ai/chat-demo)
