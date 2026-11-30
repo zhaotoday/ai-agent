@@ -50,6 +50,9 @@
 - [chatbox](https://github.com/chatboxai/chatbox)
 
 #### 开源
+- [vercel-labs/ui](https://github.com/vercel-labs/ui)
+- [TanStack/ai](https://github.com/TanStack/ai)
+- [astryx](https://github.com/meta/astryx)
 - [wechat-bot](https://github.com/wangrongding/wechat-bot)
 - [PiBot](https://github.com/w01fb0ss/PiBot)
 - [mastra](https://github.com/convex/mastra)
