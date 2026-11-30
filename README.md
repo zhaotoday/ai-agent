@@ -184,6 +184,8 @@
 - [dify-for-dsl](https://github.com/wwwzhouhui/dify-for-dsl)
 - [dify-official-plugins](https://github.com/langgenius/dify-official-plugins)
 - [Dify-Enterprise-WeChat-bot](https://github.com/luolin-ai/Dify-Enterprise-WeChat-bot)
+- [luanyujia-workbench](https://github.com/mashanglinyu/luanyujia-workbench)
+- [EnterpriseAgentFramework](https://github.com/w8123/EnterpriseAgentFramework)
 
 #### 文章
 - [AI Harness 企业级落地实践（一）](https://juejin.cn/post/7641912628643528738)
