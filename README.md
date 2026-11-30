@@ -50,6 +50,7 @@
 - [chatbox](https://github.com/chatboxai/chatbox)
 
 #### 开源
+- [wechat-bot](https://github.com/wangrongding/wechat-bot)
 - [PiBot](https://github.com/w01fb0ss/PiBot)
 - [mastra](https://github.com/convex/mastra)
 - [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS)
